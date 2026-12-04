@@ -380,8 +380,9 @@ See https://wiki.gnupg.org/AgentForwarding and related personal Notes.
 TL;DR Ligatures in the Terminal and Editor and symbols in directory listings "just work"!
 
 We (apparently...) need **BOTH** the (original)
+[APT `fonts-firacode` package](https://github.com/tonsky/FiraCode/wiki/Linux-instructions), respectively
 [DNF `fira-code-fonts` package](https://github.com/tonsky/FiraCode/wiki/Linux-instructions#fedora)
-(which is what makes Ligatures e.g. in the Kitty Terminal and Visual Studio code work)
+(which is what makes Ligatures e.g. in the Kitty Terminal and Visual Studio code work),
 *as well* as the (patched!) _[Fira Code (Nerd)](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/FiraCode)_
 (which is what makes the fancy symbols used by `lsd` work).
 
