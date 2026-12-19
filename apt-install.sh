@@ -8,15 +8,6 @@ set -euxo pipefail
 # https://docs.github.com/en/codespaces/setting-up-your-project-for-codespaces/adding-a-dev-container-configuration/introduction-to-dev-containers#how-to-use-the-devcontainerjson
 # If I'm later ever hugely missing anything here in Codespaces, then add an "else" and only install select few specific must have tools.
 if [[ -z "${CODESPACES:-}" ]]; then
-    # https://github.com/cli/cli/blob/trunk/docs/install_linux.md#debian-ubuntu-linux-raspberry-pi-os-apt
-    # gh is on Debian, but behind officially repo; e.g. on 2023-01-03 it was 2.17.0 whereas latest was 2.21.1.
-    # Adding this repo here must be done before the "apt update" and then the "apt install gh" that comes next.
-    #if [ ! -f /usr/share/keyrings/githubcli-archive-keyring.gpg ]; then
-    #    curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo dd of=/usr/share/keyrings/githubcli-archive-keyring.gpg \
-    #      && sudo chmod go+r /usr/share/keyrings/githubcli-archive-keyring.gpg \
-    #      && echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null
-    #fi
-
     sudo apt-get --allow-releaseinfo-change update
     # sudo apt-get clean && sudo apt-get update && sudo apt-get dist-upgrade -y
     # sudo apt-get update --fix-missing && sudo apt-get clean && sudo apt-get clean && sudo apt-get install -f && sudo apt-get dist-upgrade -y && sudo apt autoremove -y
@@ -29,7 +20,7 @@ if [[ -z "${CODESPACES:-}" ]]; then
     # which breaks the gcr.io/cloudshell-images/custom-image-validation:latest test_ssh (__main__.CloudDevshellTests)
 
     sudo apt-get install -y \
-        bash-completion file gh htop procps rpl unzip \
+        bash-completion file htop procps rpl unzip \
         trash-cli wipe \
         autojump fd-find \
         curl graphviz wget \
