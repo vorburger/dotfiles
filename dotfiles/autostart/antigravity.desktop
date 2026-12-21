@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Google Antigravity
-Exec=antigravity
+Exec=sh -c 'exec $(command -v antigravity-app || command -v antigravity)'
 Icon=antigravity
 Categories=Development;IDE;
 Terminal=false
