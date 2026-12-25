@@ -53,7 +53,7 @@ alias gst="git status"
 alias gd="git diff"
 alias gdh="git diff HEAD"
 alias ga="git add"
-alias gc="git commit -m "
+# gc is in dotfiles/fish/functions/gc.fish
 alias gca="git commit --amend"
 alias gaca="git add . && git commit --amend --no-edit"
 alias gacap="git add . && git commit --amend --no-edit && git push --force-with-lease vorburger"
