@@ -396,4 +396,8 @@
   ],
   "xml.server.vmargs": "-Xmx128M",
   "java.format.settings.google.mode": "jar-file",
+  "workbench.editorAssociations": {
+    "*.copilotmd": "vscode.markdown.preview.editor",
+    "*.md": "vscode.markdown.editor",
+  },
 }
